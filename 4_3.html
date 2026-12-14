@@ -1,0 +1,228 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Catalog</title>
+
+    <style>
+        /* Three vertical product columns */
+        .container {
+            display: flex;
+            gap: 20px;
+            padding: 10px;
+        }
+
+        .product {
+            border: 2px solid black;
+            padding: 15px;
+            width: 33.33%;
+            box-sizing: border-box;
+        }
+
+        .product img {
+            width: 150px;
+            height: 120px;
+        }
+
+        .product h2 {
+            color: blue;
+        }
+
+        /* Responsive layout */
+        @media (max-width: 600px) {
+            .container {
+                flex-direction: column;
+            }
+
+            .product {
+                width: 100%;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Top Section -->
+    <h1 id="top">My Product Catalog</h1>
+
+    <p>Welcome to our online product store!</p>
+
+    <!-- Product Table -->
+    <h2>Available Products</h2>
+
+    <table border="1" cellpadding="10" cellspacing="5">
+
+        <tr>
+            <th>Image</th>
+            <th>Product Name</th>
+            <th>Price</th>
+            <th>Buy Link</th>
+        </tr>
+
+        <tr>
+            <td>
+                <img src="laptop.jpeg" alt="Laptop" width="100">
+            </td>
+            <td>Laptop</td>
+            <td>₹50,000</td>
+            <td><a href="#product1">Buy</a></td>
+        </tr>
+
+        <tr>
+            <td>
+                <img src="mobile.jpeg" alt="Mobile Phone" width="100">
+            </td>
+            <td>Mobile Phone</td>
+            <td>₹20,000</td>
+            <td><a href="#product2">Buy</a></td>
+        </tr>
+
+        <tr>
+            <td>
+                <img src="headphones.jpeg" alt="Headphones" width="100">
+            </td>
+            <td>Headphones</td>
+            <td>₹2,000</td>
+            <td><a href="#product3">Buy</a></td>
+        </tr>
+
+    </table>
+
+    <hr>
+
+    <!-- Three Vertical Product Sections -->
+
+    <h2>Product Details</h2>
+
+    <div class="container">
+
+        <!-- Product 1 -->
+        <section class="product" id="product1">
+
+            <h2>Laptop</h2>
+
+            <img src="laptop.jpeg" alt="Laptop">
+
+            <p>
+                A laptop is a portable computer used for education,
+                office work, entertainment and programming.
+            </p>
+
+            <h3>Specifications</h3>
+
+            <dl>
+                <dt><b>Brand</b></dt>
+                <dd>Macbook</dd>
+
+                <dt><b>Processor</b></dt>
+                <dd>silicon M2 air</dd>
+
+                <dt><b>RAM</b></dt>
+                <dd>8 GB</dd>
+
+                <dt><b>Price</b></dt>
+                <dd>₹1,50,000</dd>
+            </dl>
+
+            <a href="#top">Back to Top</a>
+
+        </section>
+
+        <!-- Product 2 -->
+        <section class="product" id="product2">
+
+            <h2>Mobile Phone</h2>
+
+            <img src="mobile.jpeg" alt="Mobile Phone">
+
+            <p>
+                A mobile phone is a portable device used for calling,
+                messaging, browsing and taking photographs.
+            </p>
+
+            <h3>Specifications</h3>
+
+            <dl>
+                <dt><b>Brand</b></dt>
+                <dd>iphone</dd>
+
+                <dt><b>Storage</b></dt>
+                <dd>128 GB</dd>
+
+                <dt><b>RAM</b></dt>
+                <dd>8 GB</dd>
+
+                <dt><b>Price</b></dt>
+                <dd>₹1,20,000</dd>
+            </dl>
+
+            <a href="#top">Back to Top</a>
+
+        </section>
+
+        <!-- Product 3 -->
+        <section class="product" id="product3">
+
+            <h2>Headphones</h2>
+
+            <img src="headphones.jpeg" alt="Headphones">
+
+            <p>
+                Headphones are audio devices used to listen to music,
+                watch videos and attend online meetings.
+            </p>
+
+            <h3>Specifications</h3>
+
+            <dl>
+                <dt><b>Brand</b></dt>
+                <dd>Sony</dd>
+
+                <dt><b>Type</b></dt>
+                <dd>Wireless</dd>
+
+                <dt><b>Battery Life</b></dt>
+                <dd>20 Hours</dd>
+
+                <dt><b>Price</b></dt>
+                <dd>₹2,000</dd>
+            </dl>
+
+            <a href="#top">Back to Top</a>
+
+        </section>
+
+    </div>
+
+    <hr>
+
+    <!-- Google Map -->
+    <h2>Our Store Location</h2>
+
+    <iframe
+        src="https://www.google.com/maps?q=Kakinada,Andhra%20Pradesh&output=embed"
+        width="400"
+        height="300"
+        style="border:0;"
+        allowfullscreen
+        loading="lazy"
+        title="Google Map showing store location">
+    </iframe>
+
+    <br><br>
+
+    <a href="#top">Back to Top</a>
+
+    <!-- Footer -->
+    <footer>
+        <p>Copyright &copy; 2026 My Product Store</p>
+    </footer>
+
+</body>
+</html>
+```
